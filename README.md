@@ -2,7 +2,7 @@ Hi, I am Ashwani Rathee. I am a Master of Science in Computer Science graduate f
 
 I am currently looking for computer vision/perception roles in ML/Robotics teams. Please feel free to email me for any potential opportunities.
 
-- Website: [ashwanirathee.com](https://ashwanirathee.com/?utm_source=github&utm_medium=social)
+- Website: [ashwanirathee.com](https://ashwanirathee.com/?utm_source=github&utm_medium=social) / ashwanirathee.github.io (job related summary)
 - Email: arathee1@ucsc.edu
 
 Relevant Demos: [demo.ashwanirathee.com](https://demo.ashwanirathee.com)
