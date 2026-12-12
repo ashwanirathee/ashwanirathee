@@ -2,7 +2,7 @@ Hi, I am Ashwani Rathee. I am a Master of Science in Computer Science graduate f
 
 I am currently working as a Machine Learning Engineer at [MAP65](https://www.map65.com/)
 
-- Website: [ashwanirathee.com](https://ashwanirathee.com/?utm_source=github&utm_medium=social) / [ashwanirathee.github.io](https://ashwanirathee.github.io/) (job related summary)
+- Website: [ashwanirathee.com](https://ashwanirathee.com/?utm_source=github&utm_medium=social) 
 - Email: hey@ashwanirathee.com
 
 Relevant Demos: [demo.ashwanirathee.com](https://demo.ashwanirathee.com)
